@@ -3,9 +3,11 @@ name = "hinglish-speech-to-sentiment-pipeline"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.14"
+requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.139.0",
     "pydantic>=2.13.4",
     "uvicorn[standard]>=0.50.1",
+    "scikit-learn>=1.5",
+    "indic-transliteration>=2.3",
 ]
