@@ -27,7 +27,7 @@ DEVANAGARI_MAP = {
     "khud": "खुद", "apna": "अपना", "apni": "अपनी", "apne": "अपने",
     "inka": "इनका", "inki": "इनकी",
     # verbs / verb forms
-    "hai": "है", "hain": "हैं", "tha": "था", "thi": "थी", "the": "थे",
+    "hai": "है", "hain": "हैं", "tha": "था", "thi": "थी",
     "hoga": "होगा", "hogi": "होगी", "honge": "होंगे", "kar": "कर",
     "karo": "करो", "karna": "करना", "karte": "करते", "karti": "करती",
     "karta": "करता", "kiya": "किया", "ki": "की", "kiye": "किए",

@@ -17,7 +17,14 @@ HINDI_ROMAN_WORDS = [
     "woh", "wo", "unka", "unki", "uska", "uski", "iska", "iski", "khud",
     "apna", "apni", "apne", "inka", "inki",
     # verbs / verb forms
-    "hai", "hain", "tha", "thi", "the", "hoga", "hogi", "honge", "kar",
+    # note: "the" (Hindi plural past-tense of "hona") is deliberately
+    # excluded here even though it's a valid Hindi word -- it collides
+    # with the English article "the", and in code-mixed text the
+    # English reading dominates. A real cross-lingual homograph; a
+    # context-free token classifier can't resolve it without sentence
+    # context, which is exactly the kind of switch-point ambiguity the
+    # research protocol's annotation rules exist to handle.
+    "hai", "hain", "tha", "thi", "hoga", "hogi", "honge", "kar",
     "karo", "karna", "karte", "karti", "karta", "kiya", "ki", "kiye",
     "raha", "rahi", "rahe", "jana", "jaana", "jao", "gaya", "gayi",
     "gaye", "aana", "aaya", "aayi", "aaye", "dena", "diya", "di", "diye",
